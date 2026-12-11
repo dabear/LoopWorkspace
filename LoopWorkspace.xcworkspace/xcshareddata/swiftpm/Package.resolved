@@ -1,5 +1,5 @@
 {
-  "originHash" : "0e70a832638546aa92348c9d30d61b0dd3956ffa8fd15c27e309e96f15cd63d3",
+  "originHash" : "0fab856591af50d2dee8f35e4f274eacb948a1d374fc5387fdbe3e9850e7a4da",
   "pins" : [
     {
       "identity" : "amplitude-ios",
@@ -160,7 +160,7 @@
       "location" : "https://github.com/LoopKit/NightscoutKit",
       "state" : {
         "branch" : "main",
-        "revision" : "6ef0868439dcba895972d8d98ce0b9b826b43d1c"
+        "revision" : "ece8646e2b51594a9ab3a693f06cb75b91386ed9"
       }
     },
     {
